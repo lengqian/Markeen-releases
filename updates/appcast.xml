@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Markeen Alpha</title><link>https://github.com/lengqian/Markeen-releases/releases</link><description>Verified Markeen Alpha updates</description><item><title>Markeen Alpha · Build 503</title><sparkle:version>503</sparkle:version><sparkle:shortVersionString>0.1.0 Alpha · Build 503</sparkle:shortVersionString><sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion><description>&lt;html&gt;&lt;body&gt;&lt;pre style="white-space:pre-wrap;font:14px -apple-system;line-height:1.6"&gt;# Build503 · 核对删除和移动的文档
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Markeen Alpha</title><link>https://github.com/lengqian/Markeen-releases/releases</link><description>Verified Markeen Alpha updates</description><item><title>Markeen Alpha · Build 504</title><sparkle:version>504</sparkle:version><sparkle:shortVersionString>0.1.0 Alpha · Build 504</sparkle:shortVersionString><sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion><description>&lt;html&gt;&lt;body&gt;&lt;pre style="white-space:pre-wrap;font:14px -apple-system;line-height:1.6"&gt;# Build504 · 把 Git 文档核对做完
 
-- 「更新 → Git 改动」现在能看见删除和可确认的移动。点删除项可读完整 Git 旧稿。移动项可用新旧文件名或路径筛到。
-- 两侧路径和版本同时显示。文件纯移动时可读完整新版，移动并修改时可按正文或逐行核对，展开原文能看清对应字词。
-- 从旧稿打开出处会按原目录定位并标明目标的当前内容。退出重开会接回展开的原文和选区。路径或提交版变化时，阅读中的内容保留，可主动刷新列表。
+- 在「更新 → Git 改动」点「完成并继续」，直接进入下一篇待核对的文档。也可以稍后核对、撤销上次完成，或重新核对已经看完的文档。
+- 筛选「待核对」能从剩余篇目接着看。核对进度随本机工作区保存，列表和对照都显示当前范围。新增、修改、移动和删除均可完成核对。
+- 无关的 Git 提交会保留进度。文档再次变化时，只需重看受影响的一篇。回到起始文档时，保留原选区和阅读位置。
 
 适用于 macOS 12 或更新版本，支持 Intel 与 Apple Silicon。
-&lt;/pre&gt;&lt;/body&gt;&lt;/html&gt;</description><enclosure url="https://github.com/lengqian/Markeen-releases/releases/download/v0.1.0-alpha-build503/Markeen-0.1.0-alpha-build503.zip" length="8298663" type="application/octet-stream" sparkle:edSignature="9ryO8ovA6haEuoxVbU+DhLJV+OiMNf6RkVJ8q9fhc4RQHkWQDmw9ZNq7O0JCwChN5rvm3XqAyVDyMOS6DKY3Bg==" /></item></channel></rss><!-- sparkle-signatures:
-edSignature: kjCjSalt1fPLVQItclks7CEN4wZ1zW5wx3xTPCV2mdmW3IACA6hvskuM9uRIo6vm9KqwzX5g4Kut2uQ/PlPgAA==
-length: 1654
+&lt;/pre&gt;&lt;/body&gt;&lt;/html&gt;</description><enclosure url="https://github.com/lengqian/Markeen-releases/releases/download/v0.1.0-alpha-build504/Markeen-0.1.0-alpha-build504.zip" length="8340000" type="application/octet-stream" sparkle:edSignature="lDOhs/sYN4OL5Xcn4oIvxV6T0ACtfGazjY3OFT8SnIzTYntFCeCQhLJw8R4/6cmO2h+qqsKVyVPoowsjO0B9Dw==" /></item></channel></rss><!-- sparkle-signatures:
+edSignature: 5Qje5V4larSK0AmSip0p8QrVd19wDSKYVBW7aibWv8NJllwGdElxxaoIhrGEmBXcwwNrW62KzU2HWoJSeCt3AQ==
+length: 1647
 -->
