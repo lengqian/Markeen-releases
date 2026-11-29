@@ -1,18 +1,13 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Markeen Alpha</title><link>https://github.com/lengqian/Markeen-releases/releases</link><description>Verified Markeen Alpha updates</description><item><title>Markeen Alpha · Build 506</title><sparkle:version>506</sparkle:version><sparkle:shortVersionString>0.1.0 Alpha · Build 506</sparkle:shortVersionString><sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion><description>&lt;html&gt;&lt;body&gt;&lt;pre style="white-space:pre-wrap;font:14px -apple-system;line-height:1.6"&gt;# Markeen Alpha · Build 506
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Markeen Alpha</title><link>https://github.com/lengqian/Markeen-releases/releases</link><description>Verified Markeen Alpha updates</description><item><title>Markeen Alpha · Build 507</title><sparkle:version>507</sparkle:version><sparkle:shortVersionString>0.1.0 Alpha · Build 507</sparkle:shortVersionString><sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion><description>&lt;html&gt;&lt;body&gt;&lt;pre style="white-space:pre-wrap;font:14px -apple-system;line-height:1.6"&gt;# Markeen Alpha · Build 507
 
-- 阅读 Markdown 时，可以用「快速了解」生成整篇或当前章节的速览。点要点旁的「查看原文」核对引文，再返回速览。
-- 可以翻译整篇或选区的中英文。译文预览支持原文与译文逐段对照、回看原段，以及另存新的 Markdown。
-- 修复窄窗阅读独立长文时，点击目录首个章节可能触发的脚本错误。
-
-从 Build 504 更新时，也会获得粘贴草稿的入口、继续编辑、归档和项目出处检查。
-
-AI 阅读和翻译使用你在「AI 阅读辅助设置」中配置的 API 连接。Key 保存在系统钥匙串。打开或阅读文档不会自动发送文字。生成前可以确认发送范围。
-
-本轮以合成 Markdown 和独立应用状态验收流程。实际模型的译文与概括质量仍在试用范围内。
+- 欢迎页突出「打开文件或文件夹」。点旁边的箭头可以粘贴 Markdown，有留存内容时可继续草稿。
+- 顶栏的「最近打开」也能找回阅读清单和段落书签。项目内的最近打开收进文件筛选，置顶文档显示在文件树顶部。「查找本文」和「搜索项目文档」的范围更清楚。
+- 查看改动时，可以在对应内容旁展开原文，逐行查看和跳转集中在一行。项目核对突出「完成并继续」，稍后核对、查找依据和更换参考稿收在更多操作里。
+- AI 速览与翻译可从正文的更多操作打开。
 
 在 Markeen 菜单选择「检查更新…」。支持 macOS 12 或更新版本，Intel 与 Apple 芯片通用。
-&lt;/pre&gt;&lt;/body&gt;&lt;/html&gt;</description><enclosure url="https://github.com/lengqian/Markeen-releases/releases/download/v0.1.0-alpha-build506/Markeen-0.1.0-alpha-build506.zip" length="9769510" type="application/octet-stream" sparkle:edSignature="SnGNeeE7ihnhuFcv1Rfovhw/fq/qUtcJTHd+WAc+nCWa59YVT+EAr1JqSlxOcW1Jmd5tjmh03VJwrWFbygdUDA==" /></item></channel></rss><!-- sparkle-signatures:
-edSignature: sIAPLU3wlguplLha6uBVLZL98ppjkviyyfns1nfgWq2EEgzRzvVqpLZr3i6v5gA2OxYXTszxvL+/MGC81F3HDA==
-length: 1971
+&lt;/pre&gt;&lt;/body&gt;&lt;/html&gt;</description><enclosure url="https://github.com/lengqian/Markeen-releases/releases/download/v0.1.0-alpha-build507/Markeen-0.1.0-alpha-build507.zip" length="9771427" type="application/octet-stream" sparkle:edSignature="E5zCnXjRyFv4VmipEt8EWa71RV49JNrnmWDnzlOt3PBe9VuujnoJ0csWKRWPUKHy1ASIsKS6QKWcIzXKsr3+Cg==" /></item></channel></rss><!-- sparkle-signatures:
+edSignature: T3Qw32LV2Q6ykLet837m8y/ZTS2bl/RSLNor+S/vPjI5QFCYpjmGIC+i/LAq3Xz81rATD3sIxEwoQmTMYp/wAw==
+length: 1769
 -->
