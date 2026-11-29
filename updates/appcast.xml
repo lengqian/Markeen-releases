@@ -1,12 +1,18 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Markeen Alpha</title><link>https://github.com/lengqian/Markeen-releases/releases</link><description>Verified Markeen Alpha updates</description><item><title>Markeen Alpha · Build 504</title><sparkle:version>504</sparkle:version><sparkle:shortVersionString>0.1.0 Alpha · Build 504</sparkle:shortVersionString><sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion><description>&lt;html&gt;&lt;body&gt;&lt;pre style="white-space:pre-wrap;font:14px -apple-system;line-height:1.6"&gt;# Build504 · 把 Git 文档核对做完
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Markeen Alpha</title><link>https://github.com/lengqian/Markeen-releases/releases</link><description>Verified Markeen Alpha updates</description><item><title>Markeen Alpha · Build 506</title><sparkle:version>506</sparkle:version><sparkle:shortVersionString>0.1.0 Alpha · Build 506</sparkle:shortVersionString><sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion><description>&lt;html&gt;&lt;body&gt;&lt;pre style="white-space:pre-wrap;font:14px -apple-system;line-height:1.6"&gt;# Markeen Alpha · Build 506
 
-- 在「更新 → Git 改动」点「完成并继续」，直接进入下一篇待核对的文档。也可以稍后核对、撤销上次完成，或重新核对已经看完的文档。
-- 筛选「待核对」能从剩余篇目接着看。核对进度随本机工作区保存，列表和对照都显示当前范围。新增、修改、移动和删除均可完成核对。
-- 无关的 Git 提交会保留进度。文档再次变化时，只需重看受影响的一篇。回到起始文档时，保留原选区和阅读位置。
+- 阅读 Markdown 时，可以用「快速了解」生成整篇或当前章节的速览。点要点旁的「查看原文」核对引文，再返回速览。
+- 可以翻译整篇或选区的中英文。译文预览支持原文与译文逐段对照、回看原段，以及另存新的 Markdown。
+- 修复窄窗阅读独立长文时，点击目录首个章节可能触发的脚本错误。
 
-适用于 macOS 12 或更新版本，支持 Intel 与 Apple Silicon。
-&lt;/pre&gt;&lt;/body&gt;&lt;/html&gt;</description><enclosure url="https://github.com/lengqian/Markeen-releases/releases/download/v0.1.0-alpha-build504/Markeen-0.1.0-alpha-build504.zip" length="8340000" type="application/octet-stream" sparkle:edSignature="lDOhs/sYN4OL5Xcn4oIvxV6T0ACtfGazjY3OFT8SnIzTYntFCeCQhLJw8R4/6cmO2h+qqsKVyVPoowsjO0B9Dw==" /></item></channel></rss><!-- sparkle-signatures:
-edSignature: 5Qje5V4larSK0AmSip0p8QrVd19wDSKYVBW7aibWv8NJllwGdElxxaoIhrGEmBXcwwNrW62KzU2HWoJSeCt3AQ==
-length: 1647
+从 Build 504 更新时，也会获得粘贴草稿的入口、继续编辑、归档和项目出处检查。
+
+AI 阅读和翻译使用你在「AI 阅读辅助设置」中配置的 API 连接。Key 保存在系统钥匙串。打开或阅读文档不会自动发送文字。生成前可以确认发送范围。
+
+本轮以合成 Markdown 和独立应用状态验收流程。实际模型的译文与概括质量仍在试用范围内。
+
+在 Markeen 菜单选择「检查更新…」。支持 macOS 12 或更新版本，Intel 与 Apple 芯片通用。
+&lt;/pre&gt;&lt;/body&gt;&lt;/html&gt;</description><enclosure url="https://github.com/lengqian/Markeen-releases/releases/download/v0.1.0-alpha-build506/Markeen-0.1.0-alpha-build506.zip" length="9769510" type="application/octet-stream" sparkle:edSignature="SnGNeeE7ihnhuFcv1Rfovhw/fq/qUtcJTHd+WAc+nCWa59YVT+EAr1JqSlxOcW1Jmd5tjmh03VJwrWFbygdUDA==" /></item></channel></rss><!-- sparkle-signatures:
+edSignature: sIAPLU3wlguplLha6uBVLZL98ppjkviyyfns1nfgWq2EEgzRzvVqpLZr3i6v5gA2OxYXTszxvL+/MGC81F3HDA==
+length: 1971
 -->
